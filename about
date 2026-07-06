@@ -1,0 +1,43 @@
+MetaWeave
+
+**Modern Desktop Tool for DSpace Metadata Preparation & SAF Packaging**
+
+A clean, easy-to-use graphical application built for librarians and archive staff to create DSpace batch metadata and Simple Archive Format (SAF) packages — **no coding or command line required**.
+
+### ✨ Key Features
+
+**📋 Simple Mode**
+- Upload Excel, CSV, or TXT files
+- Smart auto-mapping to Dublin Core fields
+- Add custom fields easily
+- Inline data editing
+- Export ready-to-import DSpace CSV
+
+**⚡ Advanced SAF Builder**
+- Upload spreadsheet + multiple files (PDF, DOCX, PPTX, HTML, TXT)
+- Intelligent fuzzy matching between file content and titles
+- Automatically creates proper SAF folders (`dublin_core.xml` + `contents` + file)
+- Manual matching for unmatched files
+- One-click ZIP download (ready for DSpace import)
+
+---
+
+### 🚀 How to Use (Standalone Version)
+
+1. Download the latest release (`MetaWeave.zip`)
+2. Extract the folder
+3. Double-click `MetaWeave.exe`
+4. Start working immediately
+
+**No installation. 
+
+### Highlights
+- Fully offline & secure
+- Beautiful modern interface
+- Accessible & keyboard-friendly
+- Robust error handling
+
+**Perfect for libraries and archives** looking for a modern, user-friendly alternative to command-line SAF tools.
+
+---
+
