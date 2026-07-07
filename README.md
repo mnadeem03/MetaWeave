@@ -34,8 +34,8 @@ Importing metadata and building bulk imports for **DSpace** has traditionally be
 
 ### 🚀 Quick Start (Standalone Version)
 
-1. Download the latest release (`.zip` file)
-2. Extract the folder anywhere on your computer
+1. Download the latest release
+2. Click and Download "MetaWeave.exe"
 3. Double-click **`MetaWeave.exe`**
 4. The app opens in your default browser — start working immediately
 
